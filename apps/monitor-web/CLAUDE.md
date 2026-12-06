@@ -82,7 +82,7 @@ src/
 ```bash
 cd apps/monitor-web
 pnpm build   # tsc --noEmit + vite build
-pnpm lint    # eslint src --ext ts,tsx
+pnpm lint    # eslint src (ESLint 9 flat config, eslint.config.js)
 ```
 
 이 앱의 파일을 수정했다면 위 두 명령이 모두 통과해야 한다.

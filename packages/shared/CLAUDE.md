@@ -32,4 +32,4 @@ pnpm build   # tsc — 신뢰 가능
 
 이 패키지를 수정했다면 빌드가 통과해야 하고, 이 패키지에 의존하는 monitor-web/monitor-server도 함께 빌드해 타입 불일치가 없는지 확인한다.
 
-**주의**: `pnpm lint`(`eslint src --ext ts`)가 정의는 되어 있지만 ESLint 설정 파일이 없어 즉시 실패한다. 기존부터 있던 미완성 설정이므로 이번 작업 범위에서 고치지 않았다. `pnpm build`만으로 검증하고, `pnpm lint` 실패는 무시한다.
+**주의**: `pnpm lint`(`eslint src`)가 정의는 되어 있지만 ESLint 설정 파일(`eslint.config.*`)이 없어 즉시 실패한다. 기존부터 있던 미완성 설정이므로 이번 작업 범위에서 고치지 않았다. `pnpm build`만으로 검증하고, `pnpm lint` 실패는 무시한다.
